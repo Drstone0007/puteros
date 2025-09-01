@@ -1,0 +1,9 @@
+
+> puter.com@2.5.0 start=gui
+> nodemon --exec "node dev-server.js"
+
+[33m[nodemon] 3.1.0[39m
+[33m[nodemon] to restart at any time, enter `rs`[39m
+[33m[nodemon] watching path(s): *.*[39m
+[33m[nodemon] watching extensions: js,json,mjs,jsx,svg,css[39m
+[32m[nodemon] starting `node dev-server.js`[39m
