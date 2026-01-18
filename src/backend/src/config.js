@@ -51,6 +51,15 @@ config.require_email_verification_to_publish_website = false;
 config.kv_max_key_size = 1024;
 config.kv_max_value_size = 400 * 1024;
 
+config.zeroTrustGateway = {
+  jwtSecret: process.env.JWT_SECRET,
+  jwtExpiration: '15m',
+  redis: {
+    host: 'localhost',
+    port: 6379,
+  },
+};
+
 config.monitor = {
     metricsInterval: 60000,
     windowSize: 30,
