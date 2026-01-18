@@ -1,0 +1,8 @@
+[tool.poetry]
+name = "muchie"
+version = "0.1.0"
+description = "Ethical Offensive Security Toolkit"
+authors = ["Jules"]
+
+[tool.poetry.dependencies]
+python = "^3.9"
